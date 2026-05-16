@@ -1,0 +1,37 @@
+docs/agents/issue-tracker.md
+  s_350ae2edc84263::t_8f51d90721721c 1-19
+docs/agents/triage-labels.md
+  s_350ae2edc84263::t_1b75b0be603506 1-15
+docs/calls/call-notes-generated.md
+  h_2539b9c7bf1c39 1-66
+docs/agents/domain.md
+  s_350ae2edc84263::t_38af6219043072 1-15,17-35
+  s_350ae2edc84263::t_827ca74baf7bda 16
+CONTEXT.md
+  s_350ae2edc84263::t_e6dfe3badae874 1-11
+docs/calls/transcript.md
+  h_2539b9c7bf1c39 1-187
+AGENTS.md
+  s_350ae2edc84263::t_51431596003120 1-15
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.8",
+  "base_commit_sha": "714382778b336211322ffd322981274cf4214398",
+  "prompts": {},
+  "humans": {
+    "h_2539b9c7bf1c39": {
+      "author": "Unknown <unknown@example.com>"
+    }
+  },
+  "sessions": {
+    "s_350ae2edc84263": {
+      "agent_id": {
+        "tool": "windsurf",
+        "id": "",
+        "model": "unknown"
+      },
+      "human_author": "Unknown <unknown@example.com>"
+    }
+  }
+}
